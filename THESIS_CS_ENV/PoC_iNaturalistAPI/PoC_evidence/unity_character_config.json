@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "source": "iNaturalist AI Pipeline",
+    "creature": "European Comma",
+    "analysis_date": "2025-10-01",
+    "version": "1.0"
+  },
+  "character_parameters": {
+    "body_aspect_ratio": 0.33479532163742687,
+    "body_bulk": 0.44375813989121277,
+    "body_roundness": 0.34879573542767656,
+    "head_size": 0.26491994177583694,
+    "thorax_size": 0.8187772925764192,
+    "abdomen_size": 0.2314410480349345,
+    "body_taper": 0.27550567890713473,
+    "symmetry": 0.4631658701480359,
+    "pose_offset_x": 0.05973743968108924,
+    "pose_offset_y": 0.008506196792714263,
+    "appendage_count": 1.0,
+    "appendage_complexity": 1.0,
+    "surface_complexity": 0.20491747023094609,
+    "character_scale": 0.3044273312302954,
+    "animation_complexity": 1.0,
+    "shape_type": "balanced",
+    "symmetry_type": "semi_symmetric",
+    "complexity_level": "complex"
+  },
+  "unity_setup_guide": {
+    "recommended_rig": "generic",
+    "animation_layers": 6,
+    "lod_levels": 2,
+    "texture_resolution": "512x512"
+  },
+  "scripting_hooks": {
+    "body_aspect_ratio": 0.33479532163742687,
+    "body_bulk": 0.44375813989121277,
+    "appendage_count": 1.0,
+    "symmetry": 0.4631658701480359
+  }
+}
